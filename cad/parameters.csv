@@ -1,0 +1,42 @@
+Name,Expression,Status
+PVC_Leg_Length,25.25 in,Current
+OuterLoop_Sides,8,Current
+OuterLoop_Turn_Angle,360 deg / OuterLoop_Sides,Current
+Elbow_Setback,0.957 in,Current
+OuterLoop_Side,PVC_Leg_Length + 2 * Elbow_Setback,Current
+OuterLoop_Apothem,OuterLoop_Side / (2 * tan(22.5 deg)),Current
+Coupling_Loop_Dia,12 in,Current
+Coupling_Loop_Radius,Coupling_Loop_Dia / 2,Current
+Coupling_Wire_Dia,2.5 mm,Measure
+Coupling_Loop_Offset,1 in,Current
+Coupling_Center_Height,OuterLoop_Apothem - Coupling_Loop_Radius - Coupling_Loop_Offset,Current
+Mandrel_Segments,4,Proposed
+Mandrel_Arc_Angle,360 deg / Mandrel_Segments,Proposed
+Mandrel_Width,30 mm,Proposed
+Mandrel_Thickness,15 mm,Proposed
+Mandrel_Groove_Depth,0.75 mm,Proposed
+Mandrel_Groove_Dia,Coupling_Wire_Dia + 0.2 mm,Proposed
+Mandrel_Groove_Height,Mandrel_Thickness / 2,Proposed
+Mandrel_Springback,0 mm,Proposed
+Mandrel_Radius,Coupling_Loop_Radius - Coupling_Wire_Dia / 2 + Mandrel_Groove_Depth - Mandrel_Springback,Proposed
+Mandrel_Inner_Radius,Mandrel_Radius - Mandrel_Width,Proposed
+Mandrel_Dovetail_Neck,12 mm,Proposed
+Mandrel_Dovetail_Head,18 mm,Proposed
+Mandrel_Dovetail_Depth,8 mm,Proposed
+Mandrel_Dovetail_Clearance,0.2 mm,Proposed per side
+Mandrel_Screw_Bore,4 mm,Proposed
+Mandrel_Screw_Countersink,8 mm,Proposed
+Clamp_Width,20 mm,Proposed
+Clamp_Wall,3 mm,Proposed
+Clamp_Hinge_Rod_Dia,6 mm,Proposed
+Clamp_Hinge_Bore,6.4 mm,Proposed
+Clamp_Shoe_Thickness,1.5 mm,Proposed
+Lower_Clamp_Clearance,1 in,Current
+Lower_Clamp_Spacing,Capacitor_Case_Width + 2 * Lower_Clamp_Clearance + Clamp_Width,Pending case
+Lower_Bracket_Thickness,6 mm,Proposed
+Lower_Bracket_Travel,0.5 in,Proposed
+Bushing_OD,8 mm,Proposed
+Bushing_Bore,4.5 mm,Proposed
+Bushing_Length,Lower_Bracket_Thickness + 0.3 mm,Proposed
+Bushing_Flange_OD,18 mm,Proposed
+Bushing_Flange_Thickness,3 mm,Proposed
