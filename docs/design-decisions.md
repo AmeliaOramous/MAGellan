@@ -1,0 +1,11 @@
+# Design decisions — 2026-11-28
+- Use existing PVC and copper tape rather than expensive copper pipe.
+- Use 10 AWG dead-soft copper (advertised 2.5 mm; measure before final CAD).
+- Use recessed mandrel groove and localized slicer reinforcement; four identical quadrants with vertical dovetails.
+- Use hinged rather than snap-on clamps to protect copper tape; TPU replaceable shoes.
+- Use interchangeable BNC faceplate; finalize hole after actual connector arrives. SO-239 is a future option.
+- Lower clamp spacing driven by capacitor case width, with 1 in clearance each side.
+- Use ASA flanged slide bushings rather than sourced metal sleeves; check creep and sliding clearance.
+- Use two screw eyes, two continuous paracord lines and four existing screw stakes. Gorilla Wood Glue in pilot holes is supplementary only, not credited for structural strength.
+- Stand is secondary to RF prototype; temporary nonconductive suspension possible if mechanically secure and clear of people, power lines and energized components.
+- Defer motorized platform to V2.
